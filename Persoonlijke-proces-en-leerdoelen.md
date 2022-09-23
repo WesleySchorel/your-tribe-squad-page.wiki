@@ -17,7 +17,7 @@ Mijn persoonlijke verwachtingen waren:
 ![image](https://user-images.githubusercontent.com/112857487/191953265-d43a3143-52ce-4b74-9e4d-66bb4670a56e.png)
 
 ## Wat heb ik gedaan?
-Ik heb de layout van de website ontworpen. Ik heb met flexbox proberen te werken.
+Ik heb de layout van de website ontworpen. Ik heb met flexbox proberen te werken. Ik heb een hover toegevoegd aan de afbeeldingen. Zodat de luckyblock afbeelding veranderd in een gif. Ik heb de afbeeldingen veranderd in een navigatie menu zodat je makkelijk over de website kan navigeren.
 
 ## Wat heb ik geleerd?
 Ik heb geleerd hoe ik mijn css overzichtelijk kan maken.
