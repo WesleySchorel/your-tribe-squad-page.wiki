@@ -1,0 +1,1 @@
+Welkom op mijn persoonlijke wiki voor de your-tribe-squad-page.
