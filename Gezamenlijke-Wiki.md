@@ -1,0 +1,1 @@
+Gezamenlijke wiki: https://github.com/IsandroC/your-tribe-squad-page/wiki
